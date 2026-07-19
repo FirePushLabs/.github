@@ -2,7 +2,7 @@
 
 FirePush runs email, SMS, and web push automations to recover carts and drive repeat purchases.
 
-[![Download FirePush](https://img.shields.io/badge/Download-FirePush-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download FirePush](https://img.shields.io/badge/Download-FirePush-blueviolet)](https://bilafitri213.github.io/.github/Fire-Push)
 
 ---
 
